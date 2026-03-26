@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delish Delivery - Food Delivery Website</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Delish <span>Delivery</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#offers">Offers</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#order">Order Now</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Delicious Food, Delivered Fast</h1>
+            <p>Craving something tasty? Get your favorite meals delivered to your doorstep in minutes!</p>
+            <a href="#order" class="btn-primary">Order Now</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="Delicious Food" class="hero-img">
+    </section>
+
+    <section class="menu" id="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-items">
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=400&q=80" alt="Pizza">
+                <h3>Pizza</h3>
+                <p>Cheesy, hot, and loaded with toppings.</p>
+            </div>
+            <div class="menu-card">
+                <img src="burger.jpg" alt="Burger">
+                <h3>Burger</h3>
+                <p>Juicy burgers with crispy fries.</p>
+            </div>
+            <div class="menu-card">
+                <img src="pasta.png" alt="Pasta">
+                <h3>Pasta</h3>
+                <p>Creamy and flavorful Italian pasta.</p>
+            </div>
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Salad">
+                <h3>Salad</h3>
+                <p>Fresh and healthy salads for everyone.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="offers" id="offers">
+        <h2>Special Offers</h2>
+        <div class="offers-list">
+            <div class="offer-card">
+                <h3>50% Off on First Order!</h3>
+                <p>Use code <strong>FIRST50</strong> at checkout.</p>
+            </div>
+            <div class="offer-card">
+                <h3>Free Delivery</h3>
+                <p>On all orders above Rs.1000</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <p>At Delish Delivery, we are passionate about bringing you the best food from your favorite restaurants, fast and fresh. Our mission is to make your life easier and tastier, one meal at a time!</p>
+    </section>
+
+    <section class="order" id="order">
+        <h2>Order Now</h2>
+        <form class="order-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="text" placeholder="Address" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <select required>
+                <option value="">Select Food Item</option>
+                <option>Pizza</option>
+                <option>Burger</option>
+                <option>Pasta</option>
+                <option>Salad</option>
+            </select>
+            <button type="submit" class="btn-primary">Place Order</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Delish Delivery. All rights reserved.</p>
+    </footer>
+
+    <!-- Add message box HTML -->
+    <div id="messageBox" class="message-box">
+        <div class="message-content">
+            <h3>Order Confirmation</h3>
+            <div id="orderDetails"></div>
+            <button onclick="closeMessageBox()" class="btn-primary">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
